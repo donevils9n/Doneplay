@@ -1,0 +1,12 @@
+{
+  "appId": "com.doneplay.app",
+  "appName": "DonePlay",
+  "webDir": "www",
+  "backgroundColor": "#04141C",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

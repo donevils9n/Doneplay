@@ -1,0 +1,30 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2836"/>
+      <stop offset="100%" stop-color="#051822"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7FC9FF"/>
+      <stop offset="100%" stop-color="#6FE3D6"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+
+  <!-- reflexo de espelho -->
+  <rect x="80" y="80" width="864" height="864" rx="180" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- gota d'água estilizada -->
+  <path d="M512 210c130 175 220 290 220 400a220 220 0 0 1-440 0c0-110 90-225 220-400z" fill="url(#drop)"/>
+
+  <!-- brilho de vidro -->
+  <ellipse cx="430" cy="430" rx="70" ry="180" fill="url(#glint)" transform="rotate(-18 430 430)"/>
+
+  <!-- botão play no centro -->
+  <path d="M462 470l150 90-150 90z" fill="#04222A"/>
+</svg>
